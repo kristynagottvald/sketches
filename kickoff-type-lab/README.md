@@ -1,6 +1,6 @@
 # Kick Off Type Lab
 
-A p5.js type tool for exploring groovy, gooey, western lettering (built for the Lob Company Kick Off logo). Live text on the left, a Figma-style type panel on the right.
+A p5.js type tool for exploring groovy, gooey, western lettering (built for the Lób Company Kick Off logo). Live text on the left, a Figma-style type panel on the right.
 
 ## What it does
 
